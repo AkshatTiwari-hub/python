@@ -1,0 +1,7 @@
+hello 
+my name is akshat 
+i m learning python basics 
+and thish is the chapter 8 file handling in  python
+thats all 
+hhope 
+hurray 

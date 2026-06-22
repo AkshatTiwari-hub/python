@@ -1,0 +1,5 @@
+name=input("enter ur name=")
+a=int(len(name))
+print("total length of name=",a)
+print("the first letter of name=",(name[0]))
+print("the last letter of the name=",(name[a-1]))

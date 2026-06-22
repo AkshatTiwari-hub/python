@@ -1,0 +1,8 @@
+sen=input("enter a sent with any type of emoji name or making it by sign=")
+sen=sen.replace("dil","💕")
+sen=sen.replace("hass"or":)","😂")           
+sen=sen.replace("kiss"or"(<","😘") 
+sen=sen.replace("):"or"dhuk","😢") 
+sen=sen.replace("ily"or"[']","😍") 
+sen=sen.replace("happy"or":]","😊") 
+print(sen)
